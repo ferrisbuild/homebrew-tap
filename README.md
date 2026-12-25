@@ -30,7 +30,9 @@ bazel build --config=ferris //...
 ferris ui
 ```
 
-Or run it as a background service (auto-starts at login and restarts on exit; logs go to `$(brew --prefix)/var/log/ferris.log`):
+To also run a local execution worker (Seatbelt on macOS, rootless `bwrap` on Linux), start with `ferris start --worker` and build with `bazel build --config=ferris-rbe //...`.
+
+Or run cache + BES only (without `--worker`) as a background service (auto-starts at login and restarts on exit; logs go to `$(brew --prefix)/var/log/ferris.log`; for local remote execution use `ferris start --worker` instead):
 
 ```bash
 brew services start ferris
