@@ -40,4 +40,4 @@ brew services start ferris
 
 When running under `brew services`, stop it with `brew services stop ferris` (`ferris stop` stops the process, and the service manager restarts it automatically).
 
-See [ferris.build](https://ferris.build) and [ferrisbuild/ferrisbuild](https://github.com/ferrisbuild/ferrisbuild) for full documentation.
+See [ferris.build](https://ferris.build) and [ferrisbuild/releases](https://github.com/ferrisbuild/releases) for full documentation.

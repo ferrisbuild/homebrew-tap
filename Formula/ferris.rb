@@ -1,9 +1,9 @@
 class Ferris < Formula
   desc "Local remote cache, RBE worker, BES, and web UI for Bazel"
   homepage "https://ferris.build"
-  url "https://github.com/ferrisbuild/releases/releases/download/v4.5.2/ferrisbuild-4.5.2-darwin-arm64.tar.gz"
-  sha256 "ea049351cc7f297a36c5c1c0e1d48e869b2c825dc166e448757dc199da1e0934"
-  license "MIT"
+  url "https://github.com/ferrisbuild/releases/releases/download/v5.0.0/ferrisbuild-5.0.0-darwin-arm64.tar.gz"
+  sha256 "38c67b2284ca87a3cfa9e0db41a1288750178be9cb83870ece6d22c32c10a169"
+  license all_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
@@ -11,13 +11,13 @@ class Ferris < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/ferrisbuild/releases/releases/download/v4.5.2/ferrisbuild-4.5.2-linux-arm64.tar.gz"
-      sha256 "55f65bdf2b2e79a8bcd0be3cc8ba0959e38fc1bd51309089cbb1c580d6136308"
+      url "https://github.com/ferrisbuild/releases/releases/download/v5.0.0/ferrisbuild-5.0.0-linux-arm64.tar.gz"
+      sha256 "600f25b477ade892367cc0a8fb39482d198cb970a83e746701e7c6360f4c5ac5"
     end
 
     on_intel do
-      url "https://github.com/ferrisbuild/releases/releases/download/v4.5.2/ferrisbuild-4.5.2-linux-amd64.tar.gz"
-      sha256 "3feb63f8133f7de7a9030e5b9f1a9ab982c6ccdeff35a2756a623b16b9a566f9"
+      url "https://github.com/ferrisbuild/releases/releases/download/v5.0.0/ferrisbuild-5.0.0-linux-amd64.tar.gz"
+      sha256 "23e8acff8987a215089e00fcd7651ed51fec700011735fcd86bce9419500cc03"
     end
   end
 
